@@ -6,7 +6,7 @@ Learn IT fundamentals by troubleshooting a virtual university campus. Explore a 
 
 ![Schaltwerk home screen showing the Inside a computer lesson](docs/preview.jpg)
 ## Product Demo
-
+https://github.com/user-attachments/assets/a9e857aa-0f41-48f6-874f-c53eee4daa25
 
 
 ## Try it in a minute
