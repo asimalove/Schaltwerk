@@ -5,6 +5,9 @@ Learn IT fundamentals by troubleshooting a virtual university campus. Explore a 
 [Open Schaltwerk](https://schaltwerk-1c781c.asima-dev.workers.dev/) · [Try the terminal](https://schaltwerk-1c781c.asima-dev.workers.dev/#terminal) · [Настройка на русском](START-RU.txt)
 
 ![Schaltwerk home screen showing the Inside a computer lesson](docs/preview.jpg)
+## Product Demo
+
+
 
 ## Try it in a minute
 
